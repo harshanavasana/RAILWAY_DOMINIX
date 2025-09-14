@@ -1,0 +1,52 @@
+# DominiX AI Train Control System - Environment Configuration
+# Copy this file to .env and fill in your actual API keys
+
+# Indian Railway API Keys
+INDIAN_RAILWAY_API_KEY=579b464db66ec23bdd0000011e665ab860d9424d70642d8c0a3af974
+RAILWAY_GPS_API_KEY=rr_live_iJlI7VqX8b1qHNH_ZhQnJlMn_pmso1mn
+SIGNALING_API_KEY=your_signaling_api_key_here
+
+# Kaggle API Configuration
+KAGGLE_USERNAME=harshavasana
+KAGGLE_KEY=ffd8c8a7667c490d3e67845e14edaf38
+
+# Database Configuration
+POSTGRES_HOST=localhost
+POSTGRES_PORT=5432
+POSTGRES_DB=train_control
+POSTGRES_USER=user
+POSTGRES_PASSWORD=password
+
+# Redis Configuration
+REDIS_HOST=localhost
+REDIS_PORT=6379
+REDIS_PASSWORD=
+
+# Kafka Configuration
+KAFKA_BOOTSTRAP_SERVERS=localhost:9092
+KAFKA_TOPIC_TRAIN_DATA=train_data
+KAFKA_TOPIC_SIGNALS=signal_data
+KAFKA_TOPIC_ETA_PREDICTIONS=eta_predictions
+
+# ML Model Configuration
+MODEL_ETA_CHECKPOINT_PATH=./models/checkpoints/eta_model/
+MODEL_PERCEPTION_CHECKPOINT_PATH=./models/checkpoints/perception_model/
+MODEL_SIGNAL_CHECKPOINT_PATH=./models/checkpoints/signal_model/
+
+# API Configuration
+API_HOST=0.0.0.0
+API_PORT=8000
+CORS_ORIGINS=["http://localhost:3000", "http://localhost:3001"]
+
+# Logging Configuration
+LOG_LEVEL=INFO
+LOG_FILE_PATH=./logs/dominix.log
+
+# Simulation Configuration
+SIMULATION_MODE=False
+DIGITAL_TWIN_ENABLED=True
+
+# Performance Configuration
+MAX_CONCURRENT_REQUESTS=100
+REQUEST_TIMEOUT=30
+BATCH_SIZE=32
